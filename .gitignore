@@ -1,0 +1,23 @@
+# --- Raw Data (Ignores large 1M+ row CSV files) ---
+raw data/
+raw_data/
+*.csv
+!processed data/*.csv
+!processed_data/*.csv
+# --- Python & Jupyter Notebook ---
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+# --- Power BI ---
+.pbi/
+*.pbix~
+*.pbit~
+# --- Windows & Office Temporary Files ---
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
