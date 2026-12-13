@@ -116,25 +116,14 @@ Analyze the user journey from product view to purchase, find where and why the b
 ## 📁 Project Structure
 ```text
 CART-ABANDONMENT-CHECKOUT-DROP-OFF-ANALYSIS/
-│
-├── raw data/                # CSV exported from BigQuery
-│
-├── processed data/          # Cleaned and deduplicated CSV files
-│
-├── Notebook folder/         # Python notebooks for data preparation
-│   ├── 01_data_understanding.ipynb
-│   ├── 02_data_cleaning.ipynb
-│   └── 03_upload_to_mysql.ipynb
-│
-├── SQL QUERIES/             # SQL queries for business analysis
-│
-├── PBI DASHBOARD/           # Interactive Power BI dashboard (.pbix)
-│
-├── images/                  # Dashboard screenshots and visuals
-│
-├── .gitignore               # Specifies files excluded from Git
-│
-└── README.md                # Project documentation
+├── FUNNEL DASHBOARD/     # Power BI dashboard (.pbix)
+├── SQL QUERIES/          # SQL queries for business analysis
+├── notebook folder/      # Python notebooks (understanding, cleaning, MySQL upload)
+├── processed data/       # Cleaned and deduplicated CSV files
+├── IMAGE 1.png           # Dashboard screenshot
+├── IMAGE 2.png           # Dashboard screenshot
+├── .gitignore
+└── README.md
 ```
 
 ---
