@@ -196,9 +196,7 @@ Shows where each device loses shoppers, funnel drop-off by traffic source, globa
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/ArbishAnjum02/CART-ABANDONMENT-CHECKOUT-DROP-OFF-ANALYSIS.git
-   ```
-
+git clone https://github.com/ArbishAnjum02/ecommerce-funnel-analytics-python-mysql-powerbi.git ```
 2. **Python – Data Preparation**
    - Install the required Python libraries (pandas, SQLAlchemy, PyMySQL).
    - Run the Jupyter notebooks in sequence for data understanding, cleaning, and duplicate removal.
