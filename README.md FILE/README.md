@@ -182,12 +182,13 @@ The Power BI dashboard has interactive filters for date, country, and device.
 ### 1. Executive Summary
 Shows total revenue, average order value, cart and checkout abandonment rates, estimated lost revenue, the checkout funnel, revenue data quality, and daily revenue versus purchases.
 
-![Executive Summary](IMAGE%201.png)
+![Executive Summary](https://github.com/ArbishAnjum02/ecommerce-funnel-analytics-python-mysql-powerbi/blob/main/IMAGE%201.png?raw=true)
 
 ### 2. Drop-off Analysis
 Shows where each device loses shoppers, funnel drop-off by traffic source, global cart abandonment hotspots, and abandonment by traffic medium.
 
-![Drop-off Analysis](IMAGE%202.png)
+![Drop-off Analysis](https://github.com/ArbishAnjum02/ecommerce-funnel-analytics-python-mysql-powerbi/blob/main/IMAGE%202.png?raw=true)
+
 ---
 <a id="how-to-run-this-project"></a>
 
