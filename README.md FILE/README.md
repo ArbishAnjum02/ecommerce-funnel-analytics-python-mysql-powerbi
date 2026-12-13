@@ -194,10 +194,11 @@ Shows where each device loses shoppers, funnel drop-off by traffic source, globa
 
 ## 🚀 How to Run This Project
 
-1. **Clone the Repository**
+1. 1. **Clone the Repository**
    ```bash
-git clone https://github.com/ArbishAnjum02/ecommerce-funnel-analytics-python-mysql-powerbi.git ```
-
+   git clone https://github.com/ArbishAnjum02/ecommerce-funnel-analytics-python-mysql-powerbi.git
+   cd ecommerce-funnel-analytics-python-mysql-powerbi
+   ```
 2. **Python – Data Preparation**
    - Install the required Python libraries (pandas, SQLAlchemy, PyMySQL).
    - Run the Jupyter notebooks in sequence for data understanding, cleaning, and duplicate removal.
