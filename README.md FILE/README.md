@@ -225,20 +225,13 @@ Analysis of about 522K events showed a **cart abandonment rate of 81.25%** and a
 
 ## ✅ Business Recommendations
 
-| Priority | Recommendation | Why It Matters |
-|---|---|---|
-| **High** | **Simplify checkout:** offer guest checkout, reduce form fields, and cut unnecessary steps. | Targets the 56% checkout abandonment among users who are ready to buy. |
-| **High** | **Show the full cost early:** display shipping, tax, and delivery time before checkout. | Unexpected extra costs are a common reason shoppers leave. |
-| **High** | **Send cart-recovery emails and reminders** (for example, after 1 hour and after 24 hours). | Brings back high-intent users who already added items. |
-| **High** | **Add more payment options** such as UPI, wallets, cards, and pay-later. | Limited payment choices cause last-step drop-off. |
-| **Medium** | **A/B test the checkout page:** button text, trust badges, and layout. | Shows which change actually improves conversion. |
-| **Medium** | **Review paid (cpc) and "Other" traffic:** check landing pages, targeting, and budget. | Avoids paying for visitors who rarely buy. |
-| **Medium** | **Learn from the best-converting journeys:** improve product discovery and recommendations across the site. | Users navigating within the store convert best. |
-| **Medium** | **Plan for seasonality:** prepare stock and offers for Nov–Dec, and run retention campaigns in January. | Reduces dependence on a short peak season. |
-| **Low** | **Fix revenue tracking gaps** (8.31% of purchases have missing revenue). | Improves the accuracy of all future reporting. |
+- Simplify checkout: Add guest checkout and cut form fields to reduce the 56% checkout abandonment.
+- Show full costs early: Display shipping, tax, and delivery time before checkout.
+- Recover abandoned carts: Send reminder emails after 1 hour and 24 hours.
+- Optimize paid traffic: Review cpc and "Other" traffic, and A/B test the checkout page.
+- Fix revenue tracking: Resolve the 8.31% of purchases with missing revenue.
 
-**Expected impact:** Recovering even **10%** of the estimated lost revenue would add about **44K**, which is roughly a **13%** increase on current revenue.
-
+Expected impact: Recovering 10% of lost revenue adds about 44K, a roughly 13% increase.
 ---
 <a id="limitations"></a>
 
