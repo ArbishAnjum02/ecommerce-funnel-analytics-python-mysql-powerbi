@@ -227,6 +227,7 @@ Analysis of about 522K events showed a **cart abandonment rate of 81.25%** and a
 
 - Simplify checkout: Add guest checkout and cut form fields to reduce the 56% checkout abandonment.
 - Show full costs early: Display shipping, tax, and delivery time before checkout.
+- Add payment options: Offer digital wallets, cards, and pay-later to reduce last-step drop-off.
 - Recover abandoned carts: Send reminder emails after 1 hour and 24 hours.
 - Optimize paid traffic: Review cpc and "Other" traffic, and A/B test the checkout page.
 - Fix revenue tracking: Resolve the 8.31% of purchases with missing revenue.
